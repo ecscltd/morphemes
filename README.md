@@ -31,7 +31,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/github_username/repo_name">
-    <img src="https://raw.githubusercontent.com/ecscstatsconsulting/morphemes/main/images/morphemes-logo.png" alt="Logo" width="200" height="200">
+    <img src="https://raw.githubusercontent.com/ecscltd/morphemes/main/images/morphemes-logo.png" alt="Logo" width="200" height="200">
   </a>
 
 <h3 align="center">morphemes</h3>
@@ -40,7 +40,7 @@
     A practical Python Library for identifying morphemes in the english language.
     <br />
 
-[//]: # (    <a href="https://github.com/ecscstatsconsulting/morphemes"><strong>Explore the docs »</strong></a>)
+[//]: # (    <a href="https://github.com/ecscltd/morphemes"><strong>Explore the docs »</strong></a>)
 
 [//]: # (    <br />)
     <br />
@@ -48,9 +48,9 @@
 [//]: # (    <a href="https://github.com/github_username/repo_name">View Demo</a>)
 
 [//]: # (    ·)
-    <a href="https://github.com/ecscstatsconsulting/morphemes/issues">Report Bug</a>
+    <a href="https://github.com/ecscltd/morphemes/issues">Report Bug</a>
     ·
-    <a href="https://github.com/ecscstatsconsulting/morphemes/issues">Request Feature</a>
+    <a href="https://github.com/ecscltd/morphemes/issues">Request Feature</a>
   </p>
 </div>
 
@@ -205,7 +205,7 @@ along with other lookups to help properly detect morphemes.
 - [ ] Handling of unknown words
 
 
-See the [open issues](https://github.com/ecscstatsconsulting/morphemes/issues) for a full list of 
+See the [open issues](https://github.com/ecscltd/morphemes/issues) for a full list of 
 proposed features (and known issues).
 
 <p align="right">(<a href="#top">back to top</a>)</p>
@@ -252,9 +252,9 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-ECSC, ltd - ecsctechdepartment@gmail.com
+ECSC, Ltd. - [tech.support@ecscltd.com](mailto:tech.support@ecscltd.com)
 
-Project Link: [https://github.com/ecscstatsconsulting/morphemes](https://github.com/ecscstatsconsulting/morphemes)
+Project Link: [https://github.com/ecscltd/morphemes](https://github.com/ecscltd/morphemes)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -272,16 +272,16 @@ Project Link: [https://github.com/ecscstatsconsulting/morphemes](https://github.
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/ecscstatsconsulting/morphemes.svg?style=for-the-badge
-[contributors-url]: https://github.com/ecscstatsconsulting/morphemes/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/ecscstatsconsulting/morphemes.svg?style=for-the-badge
-[forks-url]: https://github.com/ecscstatsconsulting/morphemes/network/members
-[stars-shield]: https://img.shields.io/github/stars/ecscstatsconsulting/morphemes.svg?style=for-the-badge
-[stars-url]: https://github.com/ecscstatsconsulting/morphemes/stargazers
-[issues-shield]: https://img.shields.io/github/issues/ecscstatsconsulting/morphemes.svg?style=for-the-badge
-[issues-url]: https://github.com/ecscstatsconsulting/morphemes/issues
-[license-shield]: https://img.shields.io/github/license/ecscstatsconsulting/morphemes.svg?style=for-the-badge
-[license-url]: https://github.com/ecscstatsconsulting/morphemes/blob/master/LICENSE.txt
+[contributors-shield]: https://img.shields.io/github/contributors/ecscltd/morphemes.svg?style=for-the-badge
+[contributors-url]: https://github.com/ecscltd/morphemes/graphs/contributors
+[forks-shield]: https://img.shields.io/github/forks/ecscltd/morphemes.svg?style=for-the-badge
+[forks-url]: https://github.com/ecscltd/morphemes/network/members
+[stars-shield]: https://img.shields.io/github/stars/ecscltd/morphemes.svg?style=for-the-badge
+[stars-url]: https://github.com/ecscltd/morphemes/stargazers
+[issues-shield]: https://img.shields.io/github/issues/ecscltd/morphemes.svg?style=for-the-badge
+[issues-url]: https://github.com/ecscltd/morphemes/issues
+[license-shield]: https://img.shields.io/github/license/ecscltd/morphemes.svg?style=for-the-badge
+[license-url]: https://github.com/ecscltd/morphemes/blob/master/LICENSE.txt
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 
 [//]: # ([linkedin-url]: https://linkedin.com/in/linkedin_username)
